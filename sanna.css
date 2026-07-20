@@ -9,3 +9,7 @@ body {
   width: 300px;
   height: auto;
 }
+
+img {
+  border-radius: 10px;
+}
